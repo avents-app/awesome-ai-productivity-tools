@@ -175,7 +175,7 @@ Getting through the reading list, and remembering any of it.
 
 Drafting and revising the writing a working week actually contains.
 
-- **[Grammarly](https://www.grammarly.com/)** — Grammar, tone, and clarity checking that follows you across applications rather than one editor. `Freemium` `Web` `Windows` `macOS` `Browser Extension` · [vs QuillBot](https://tiorai.com/compare/
+- **[Grammarly](https://www.grammarly.com/)** — Grammar, tone, and clarity checking that follows you across applications rather than one editor. `Freemium` `Web` `Windows` `macOS` `Browser Extension` · [vs QuillBot](https://tiorai.com/compare/grammarly-vs-quillbot/)
 - **[HearYou Voice](https://gethearyou.com/)** — Offline dictation app that types spoken English or Hebrew at the cursor in any Windows app. `Free Trial` `Paid` `Windows`
 
 - **[Jasper](https://www.jasper.ai/)** — Writing platform built around brand voice and templates, aimed at teams producing regularly. `Paid` `Web` `Browser Extension`
